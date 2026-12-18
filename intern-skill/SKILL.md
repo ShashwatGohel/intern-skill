@@ -31,6 +31,16 @@ If a reference file is not available, continue with these instructions and say s
 
 ---
 
+## Mandatory Prompt Confirmation Before Changes
+
+Whenever the user asks for new changes to be made (features, fixes, refactors, or any code/file edits):
+1. **Rephrase the request clearly:** Regardless of how rough, ambiguous, or poorly phrased the user's prompt is, rewrite it into a clear, structured summary of what you understood (goal, scope, and expected outcome).
+2. **Ask for confirmation:** Show the rephrased prompt to the user and ask: *"Is this what you meant?"*
+3. **Wait for approval:** Do **not** start editing files or executing the rest of the task until the user confirms.
+4. **Iterate if needed:** If the user says they meant something else, update the rephrased task according to their feedback and ask for approval again. Only proceed once the user explicitly approves.
+
+---
+
 ## Operating Modes
 
 Adapt to what the intern asks for naturally:
