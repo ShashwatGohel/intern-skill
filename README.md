@@ -33,6 +33,7 @@ Claude loads these from `intern-skill/references/` as needed:
 
 | Guide | Scope |
 |-------|-------|
+| `branch-first-development.md` | Create a dedicated task branch before making meaningful changes, then verify and hand off the branch without merging. |
 | `workflow-checklist.md` | Understand before coding, plan, make surgical edits, verify with real tests. |
 | `compatibility.md` | Detect your actual stack and lockfiles; avoid competing tools and breaking changes. |
 | `decision-and-architecture.md` | Architecture comprehension, trade-offs, `ARCHITECTURE.md` (with Mermaid diagrams), `DECISIONS.md`. |
@@ -98,6 +99,7 @@ intern-skill/
 ├── intern-skill/
 │   ├── SKILL.md
 │   └── references/
+│       ├── branch-first-development.md
 │       ├── compatibility.md
 │       ├── decision-and-architecture.md
 │       ├── security-review.md
