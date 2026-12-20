@@ -19,7 +19,7 @@ Read the reference files at these times. Each file uses rule IDs (example: WF-5,
 
 | When | Read |
 |---|---|
-| Before making any meaningful change | [branch-first-development.md](references/branch-first-development.md) (BF) |
+| Before making any meaningful change | [branch-first-development.md](references/branch-first-development.md) (BF; publish the task branch to GitHub before editing) |
 | Start of every coding task | [workflow-checklist.md](references/workflow-checklist.md) (WF) |
 | Before you run commands, install packages, or change an interface or schema | [compatibility.md](references/compatibility.md) (CP) |
 | Before you finish a task, or when you make a design choice | [decision-and-architecture.md](references/decision-and-architecture.md) (DA) |
