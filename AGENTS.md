@@ -1,5 +1,12 @@
 # Repository Engineering Instructions
 
+These instructions are mandatory whenever the `intern-skill` is used by Codex
+or Claude.
+
+For the detailed workflow, read and apply the
+[`branch-first-development.md`](references/branch-first-development.md)
+reference.
+
 ## Branch-first development
 
 Never implement a new feature, fix, refactor, documentation change, or other
@@ -33,5 +40,7 @@ exception before proceeding.
 ## Branch completion
 
 When the work is ready, report the branch name, verification performed, and a
-concise pull-request summary. The user or repository maintainer decides when to
-commit, push, open a pull request, merge, and delete the branch.
+concise pull-request summary. Then stop and request the user's explicit
+approval to merge. Do not merge, commit, push, open a pull request, or delete
+the branch before that approval. After the user explicitly approves, merge the
+feature branch into its base branch, verify the merge, and report the result.
