@@ -18,12 +18,14 @@ Before editing files:
 2. If the worktree contains unrelated changes, preserve them and do not include
    them in the task branch.
 3. Update local `main` only when explicitly requested and when doing so is safe.
-4. Create and switch to a dedicated branch from the intended base branch:
+4. Create and switch to a dedicated branch from the intended base branch, then
+   publish that branch to GitHub before editing files:
 
    ```powershell
    git switch main
    git pull --ff-only
    git switch -c feature/<short-description>
+   git push -u origin feature/<short-description>
    ```
 
    Use `fix/<short-description>` for bug fixes, `docs/<short-description>` for
@@ -31,8 +33,9 @@ Before editing files:
 5. Implement and verify the change on that branch.
 6. Review `git diff` and `git status` before handing the work off.
 
-Do not commit, push, merge, delete branches, or rewrite history unless the user
-explicitly asks for that action. If the current branch is `main`, stop before
+Do not commit, push additional changes, merge, delete branches, or rewrite
+history unless the user explicitly asks for that action. Publishing the empty
+task branch is required by the workflow above. If the current branch is `main`, stop before
 making implementation edits and create or request a task branch first. If the
 user explicitly asks for a change directly on `main`, ask them to confirm that
 exception before proceeding.
