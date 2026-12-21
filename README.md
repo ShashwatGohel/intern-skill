@@ -38,6 +38,7 @@ Claude loads these from `intern-skill/references/` as needed:
 | `compatibility.md` | Detect your actual stack and lockfiles; avoid competing tools and breaking changes. |
 | `decision-and-architecture.md` | Architecture comprehension, trade-offs, `ARCHITECTURE.md` (with Mermaid diagrams), `DECISIONS.md`. |
 | `security-review.md` | Auth, access control, input validation, and `SECURITY_REVIEW.md` guidelines. |
+| `multi-agent-orchestration.md` | Split tasks across multiple agents (2 worker agents executing with live progress, followed by 3 reviewer agents). |
 
 ## Installation
 
@@ -102,6 +103,7 @@ intern-skill/
 │       ├── branch-first-development.md
 │       ├── compatibility.md
 │       ├── decision-and-architecture.md
+│       ├── multi-agent-orchestration.md
 │       ├── security-review.md
 │       └── workflow-checklist.md
 ├── .gitignore
